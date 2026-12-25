@@ -1,0 +1,15 @@
+# Firmware and device-specific metadata (local only)
+*.img
+*-request.json
+*-response.json
+ota-path.txt
+adb-password.txt
+*.pcap
+*.pcapng
+
+# Runtime logs, captured request data, and local tools
+logs/
+android/
+node_modules/
+.env
+.env.*
